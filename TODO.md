@@ -1,7 +1,7 @@
 - [ ] quadtree
   - [x] map
   - [x] clean
-  - [ ] keep
+  - [x] keep
   - [ ] query
 - [ ] test
 - [ ] array-type
