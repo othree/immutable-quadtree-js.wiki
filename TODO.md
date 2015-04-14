@@ -1,5 +1,5 @@
 - [ ] quadtree
-  - [ ] map
+  - [x] map
   - [ ] clean
   - [ ] keep
   - [ ] query
