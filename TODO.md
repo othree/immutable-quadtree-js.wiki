@@ -1,8 +1,8 @@
-- [ ] quadtree
+- [x] quadtree
   - [x] map
   - [x] clean
   - [x] keep
-  - [ ] query
+  - [x] query
 - [ ] test
 - [ ] array-type
 - [ ] abstract data oprtation
