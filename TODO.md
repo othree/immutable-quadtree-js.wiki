@@ -1,10 +1,11 @@
-- [x] quadtree
+- [ ] quadtree
   - [x] map
   - [x] clean
   - [x] keep
   - [x] query
   - [x] remove
+  - [ ] unique option
 - [x] test
-- [ ] array-type
+- [x] array-type
 - [x] abstract data oprtation
 - [ ] immutable.js support
