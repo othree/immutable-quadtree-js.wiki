@@ -5,5 +5,5 @@
   - [x] query
 - [x] test
 - [ ] array-type
-- [ ] abstract data oprtation
+- [x] abstract data oprtation
 - [ ] immutable.js support
