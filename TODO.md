@@ -3,7 +3,7 @@
   - [x] clean
   - [x] keep
   - [x] query
-- [ ] test
+- [x] test
 - [ ] array-type
 - [ ] abstract data oprtation
 - [ ] immutable.js support
