@@ -11,7 +11,8 @@
 - [x] abstract data oprtation
 - [ ] immutable.js support
   - [x] map
-  - [ ] list
+  - [x] list
+  - [ ] module include
 - [ ] doc
   - [x] base
   - [ ] API reference
