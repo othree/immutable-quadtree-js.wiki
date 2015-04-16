@@ -10,4 +10,6 @@
 - [x] array-type
 - [x] abstract data oprtation
 - [ ] immutable.js support
-- [ ] doc
+- [x] doc base
+- [ ] full doc
+- [ ] intro
