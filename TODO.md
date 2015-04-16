@@ -1,6 +1,6 @@
 - [ ] quadtree
   - [x] map
-  - [ ] reduce
+  - [x] reduce
   - [x] clean
   - [x] keep
   - [x] query
