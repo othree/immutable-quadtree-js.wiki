@@ -10,6 +10,8 @@
 - [x] array-type
 - [x] abstract data oprtation
 - [ ] immutable.js support
+  - [x] map
+  - [ ] list
 - [ ] doc
   - [x] base
   - [ ] API reference
